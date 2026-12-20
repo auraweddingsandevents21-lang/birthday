@@ -1,0 +1,6 @@
+{
+  "name": "Happy Birthday Lavanya",
+  "description": "A romantic interactive birthday keepsake for Lavanya featuring a secret PIN lock screen, confetti hero, interactive birthday candles, polaroid stack, vinyl music player, 3D scrapbook album, lined-paper love letter, sticky notes, and a glowing heart finale.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
